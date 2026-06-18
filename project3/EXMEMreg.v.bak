@@ -1,0 +1,32 @@
+module EXMEMreg (
+    input clk,
+
+    input [63:0] EX_ALUResult, EX_ReadData2, EX_BranchAddr,
+    input [4:0] EX_Rd,
+    input EX_Zero,
+    input EX_RegWrite, EX_MemtoReg, 단계용
+    input EX_MemRead, EX_MemWrite, EX_Branch, 단계용
+
+    output reg [63:0] MEM_ALUResult, MEM_ReadData2, MEM_BranchAddr,
+    output reg [4:0] MEM_Rd,
+    output reg MEM_Zero,
+    output reg MEM_RegWrite, MEM_MemtoReg,
+    output reg MEM_MemRead, MEM_MemWrite, MEM_Branch
+);
+
+    always @(posedge clk) begin
+        MEM_ALUResult <= EX_ALUResult;
+        MEM_ReadData2 <= EX_ReadData2;
+        MEM_BranchAddr <= EX_BranchAddr;
+        MEM_Rd         <= EX_Rd;
+        
+
+        MEM_Zero       <= EX_Zero;
+
+        MEM_RegWrite   <= EX_RegWrite;
+        MEM_MemtoReg   <= EX_MemtoReg;
+        MEM_MemRead    <= EX_MemRead;
+        MEM_MemWrite   <= EX_MemWrite;
+        MEM_Branch     <= EX_Branch;
+    end
+endmodule

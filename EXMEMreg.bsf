@@ -1,0 +1,176 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 16 16 272 256)
+	(text "EXMEMreg" (rect 5 0 54 12)(font "Arial" ))
+	(text "inst" (rect 8 224 20 236)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 10 12)(font "Arial" ))
+		(text "clk" (rect 21 27 31 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "ex_branch" (rect 0 0 42 12)(font "Arial" ))
+		(text "ex_branch" (rect 21 43 63 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 1))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "ex_memread" (rect 0 0 54 12)(font "Arial" ))
+		(text "ex_memread" (rect 21 59 75 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "ex_memwrite" (rect 0 0 54 12)(font "Arial" ))
+		(text "ex_memwrite" (rect 21 75 75 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80)(line_width 1))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "ex_regwrite" (rect 0 0 46 12)(font "Arial" ))
+		(text "ex_regwrite" (rect 21 91 67 103)(font "Arial" ))
+		(line (pt 0 96)(pt 16 96)(line_width 1))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "ex_memtoreg" (rect 0 0 56 12)(font "Arial" ))
+		(text "ex_memtoreg" (rect 21 107 77 119)(font "Arial" ))
+		(line (pt 0 112)(pt 16 112)(line_width 1))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "ex_aluzero" (rect 0 0 42 12)(font "Arial" ))
+		(text "ex_aluzero" (rect 21 123 63 135)(font "Arial" ))
+		(line (pt 0 128)(pt 16 128)(line_width 1))
+	)
+	(port
+		(pt 0 144)
+		(input)
+		(text "ex_regrd[4..0]" (rect 0 0 57 12)(font "Arial" ))
+		(text "ex_regrd[4..0]" (rect 21 139 78 151)(font "Arial" ))
+		(line (pt 0 144)(pt 16 144)(line_width 3))
+	)
+	(port
+		(pt 0 160)
+		(input)
+		(text "ex_newpc[63..0]" (rect 0 0 64 12)(font "Arial" ))
+		(text "ex_newpc[63..0]" (rect 21 155 85 167)(font "Arial" ))
+		(line (pt 0 160)(pt 16 160)(line_width 3))
+	)
+	(port
+		(pt 0 176)
+		(input)
+		(text "ex_aluresult[63..0]" (rect 0 0 71 12)(font "Arial" ))
+		(text "ex_aluresult[63..0]" (rect 21 171 92 183)(font "Arial" ))
+		(line (pt 0 176)(pt 16 176)(line_width 3))
+	)
+	(port
+		(pt 0 192)
+		(input)
+		(text "ex_rd2[63..0]" (rect 0 0 53 12)(font "Arial" ))
+		(text "ex_rd2[63..0]" (rect 21 187 74 199)(font "Arial" ))
+		(line (pt 0 192)(pt 16 192)(line_width 3))
+	)
+	(port
+		(pt 256 32)
+		(output)
+		(text "mem_branch" (rect 0 0 54 12)(font "Arial" ))
+		(text "mem_branch" (rect 181 27 235 39)(font "Arial" ))
+		(line (pt 256 32)(pt 240 32)(line_width 1))
+	)
+	(port
+		(pt 256 48)
+		(output)
+		(text "mem_memread" (rect 0 0 66 12)(font "Arial" ))
+		(text "mem_memread" (rect 169 43 235 55)(font "Arial" ))
+		(line (pt 256 48)(pt 240 48)(line_width 1))
+	)
+	(port
+		(pt 256 64)
+		(output)
+		(text "mem_memwrite" (rect 0 0 66 12)(font "Arial" ))
+		(text "mem_memwrite" (rect 169 59 235 71)(font "Arial" ))
+		(line (pt 256 64)(pt 240 64)(line_width 1))
+	)
+	(port
+		(pt 256 80)
+		(output)
+		(text "mem_regwrite" (rect 0 0 57 12)(font "Arial" ))
+		(text "mem_regwrite" (rect 178 75 235 87)(font "Arial" ))
+		(line (pt 256 80)(pt 240 80)(line_width 1))
+	)
+	(port
+		(pt 256 96)
+		(output)
+		(text "mem_memtoreg" (rect 0 0 68 12)(font "Arial" ))
+		(text "mem_memtoreg" (rect 167 91 235 103)(font "Arial" ))
+		(line (pt 256 96)(pt 240 96)(line_width 1))
+	)
+	(port
+		(pt 256 112)
+		(output)
+		(text "mem_aluzero" (rect 0 0 54 12)(font "Arial" ))
+		(text "mem_aluzero" (rect 181 107 235 119)(font "Arial" ))
+		(line (pt 256 112)(pt 240 112)(line_width 1))
+	)
+	(port
+		(pt 256 128)
+		(output)
+		(text "mem_regrd[4..0]" (rect 0 0 69 12)(font "Arial" ))
+		(text "mem_regrd[4..0]" (rect 166 123 235 135)(font "Arial" ))
+		(line (pt 256 128)(pt 240 128)(line_width 3))
+	)
+	(port
+		(pt 256 144)
+		(output)
+		(text "mem_newpc[63..0]" (rect 0 0 76 12)(font "Arial" ))
+		(text "mem_newpc[63..0]" (rect 159 139 235 151)(font "Arial" ))
+		(line (pt 256 144)(pt 240 144)(line_width 3))
+	)
+	(port
+		(pt 256 160)
+		(output)
+		(text "mem_aluresult[63..0]" (rect 0 0 83 12)(font "Arial" ))
+		(text "mem_aluresult[63..0]" (rect 152 155 235 167)(font "Arial" ))
+		(line (pt 256 160)(pt 240 160)(line_width 3))
+	)
+	(port
+		(pt 256 176)
+		(output)
+		(text "mem_rd2[63..0]" (rect 0 0 64 12)(font "Arial" ))
+		(text "mem_rd2[63..0]" (rect 171 171 235 183)(font "Arial" ))
+		(line (pt 256 176)(pt 240 176)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 240 224)(line_width 1))
+	)
+)

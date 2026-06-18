@@ -1,0 +1,850 @@
+ -- Copyright (C) 1991-2013 Altera Corporation
+ -- Your use of Altera Corporation's design tools, logic functions 
+ -- and other software and tools, and its AMPP partner logic 
+ -- functions, and any output files from any of the foregoing 
+ -- (including device programming or simulation files), and any 
+ -- associated documentation or information are expressly subject 
+ -- to the terms and conditions of the Altera Program License 
+ -- Subscription Agreement, Altera MegaCore Function License 
+ -- Agreement, or other applicable license agreement, including, 
+ -- without limitation, that your use is for the sole purpose of 
+ -- programming logic devices manufactured by Altera and sold by 
+ -- Altera or its authorized distributors.  Please refer to the 
+ -- applicable agreement for further details.
+ -- 
+ -- This is a Quartus II output file. It is for reporting purposes only, and is
+ -- not intended for use as a Quartus II input file. This file cannot be used
+ -- to make Quartus II pin assignments - for instructions on how to make pin
+ -- assignments, please see Quartus II help.
+ ---------------------------------------------------------------------------------
+
+
+
+ ---------------------------------------------------------------------------------
+ -- NC            : No Connect. This pin has no internal connection to the device.
+ -- DNU           : Do Not Use. This pin MUST NOT be connected.
+ -- VCCINT        : Dedicated power pin, which MUST be connected to VCC  (1.0V).
+ -- VCCIO         : Dedicated power pin, which MUST be connected to VCC
+ --                 of its bank.
+ --					Bank 1:		2.5V
+ --					Bank 2:		2.5V
+ --					Bank 3:		2.5V
+ --					Bank 4:		2.5V
+ --					Bank 5:		2.5V
+ --					Bank 6:		2.5V
+ --					Bank 7:		2.5V
+ --					Bank 8:		2.5V
+ -- GND           : Dedicated ground pin. Dedicated GND pins MUST be connected to GND.
+ --					It can also be used to report unused dedicated pins. The connection
+ --					on the board for unused dedicated pins depends on whether this will
+ --					be used in a future design. One example is device migration. When
+ --					using device migration, refer to the device pin-tables. If it is a
+ --					GND pin in the pin table or if it will not be used in a future design
+ --					for another purpose the it MUST be connected to GND. If it is an unused
+ --					dedicated pin, then it can be connected to a valid signal on the board
+ --					(low, high, or toggling) if that signal is required for a different
+ --					revision of the design.
+ -- GND+          : Unused input pin. It can also be used to report unused dual-purpose pins.
+ --					This pin should be connected to GND. It may also be connected  to a
+ --					valid signal  on the board  (low, high, or toggling)  if that signal
+ --					is required for a different revision of the design.
+ -- GND*          : Unused  I/O  pin. Connect each pin marked GND* directly to GND
+ --           	    or leave it unconnected.
+ -- RESERVED      : Unused I/O pin, which MUST be left unconnected.
+ -- RESERVED_INPUT    : Pin is tri-stated and should be connected to the board.
+ -- RESERVED_INPUT_WITH_WEAK_PULLUP    : Pin is tri-stated with internal weak pull-up resistor.
+ -- RESERVED_INPUT_WITH_BUS_HOLD       : Pin is tri-stated with bus-hold circuitry.
+ -- RESERVED_OUTPUT_DRIVEN_HIGH        : Pin is output driven high.
+ ---------------------------------------------------------------------------------
+
+
+
+ ---------------------------------------------------------------------------------
+ -- Pin directions (input, output or bidir) are based on device operating in user mode.
+ ---------------------------------------------------------------------------------
+
+Quartus II 64-Bit Version 13.1.0 Build 162 10/23/2013 SJ Web Edition
+CHIP  "top_level_pgh"  ASSIGNED TO AN: EP4CE115F29I8L
+
+Pin Name/Usage               : Location  : Dir.   : I/O Standard      : Voltage : I/O Bank  : User Assignment
+-------------------------------------------------------------------------------------------------------------
+VCCIO8                       : A2        : power  :                   : 2.5V    : 8         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : A3        :        :                   :         : 8         :                
+INSTRUCTION[18]              : A4        : input  : 2.5 V             :         : 8         : N              
+VCCIO8                       : A5        : power  :                   : 2.5V    : 8         :                
+PROBE[17]                    : A6        : output : 2.5 V             :         : 8         : N              
+LOOK[19]                     : A7        : output : 2.5 V             :         : 8         : N              
+INSTRUCTION[10]              : A8        : input  : 2.5 V             :         : 8         : N              
+VCCIO8                       : A9        : power  :                   : 2.5V    : 8         :                
+ADDRESS[63]                  : A10       : output : 2.5 V             :         : 8         : N              
+READ_VALUE[25]               : A11       : output : 2.5 V             :         : 8         : N              
+PROBE[4]                     : A12       : output : 2.5 V             :         : 8         : N              
+VCCIO8                       : A13       : power  :                   : 2.5V    : 8         :                
+GND+                         : A14       :        :                   :         : 8         :                
+GND+                         : A15       :        :                   :         : 7         :                
+VCCIO7                       : A16       : power  :                   : 2.5V    : 7         :                
+ADDRESS[52]                  : A17       : output : 2.5 V             :         : 7         : N              
+ADDRESS[15]                  : A18       : output : 2.5 V             :         : 7         : N              
+ADDRESS[26]                  : A19       : output : 2.5 V             :         : 7         : N              
+VCCIO7                       : A20       : power  :                   : 2.5V    : 7         :                
+PROBE[59]                    : A21       : output : 2.5 V             :         : 7         : N              
+PROBE[45]                    : A22       : output : 2.5 V             :         : 7         : N              
+LOOK[40]                     : A23       : output : 2.5 V             :         : 7         : N              
+VCCIO7                       : A24       : power  :                   : 2.5V    : 7         :                
+INSTRUCTION[23]              : A25       : input  : 2.5 V             :         : 7         : N              
+LOOK[44]                     : A26       : output : 2.5 V             :         : 7         : N              
+VCCIO7                       : A27       : power  :                   : 2.5V    : 7         :                
+VCCIO2                       : AA1       : power  :                   : 2.5V    : 2         :                
+GND                          : AA2       : gnd    :                   :         :           :                
+CONSTANT_4[21]               : AA3       : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[25]               : AA4       : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[47]               : AA5       : input  : 2.5 V             :         : 2         : N              
+CURRENT_PC[18]               : AA6       : output : 2.5 V             :         : 2         : N              
+CURRENT_PC[11]               : AA7       : output : 2.5 V             :         : 2         : N              
+CURRENT_PC[41]               : AA8       : output : 2.5 V             :         : 3         : N              
+GNDA1                        : AA9       : gnd    :                   :         :           :                
+CURRENT_PC[51]               : AA10      : output : 2.5 V             :         : 3         : N              
+VCCIO3                       : AA11      : power  :                   : 2.5V    : 3         :                
+CURRENT_PC[24]               : AA12      : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[33]               : AA13      : input  : 2.5 V             :         : 3         : N              
+CURRENT_PC[5]                : AA14      : output : 2.5 V             :         : 3         : N              
+PROBE[42]                    : AA15      : output : 2.5 V             :         : 4         : N              
+ADDRESS[5]                   : AA16      : output : 2.5 V             :         : 4         : N              
+CONSTANT_4[11]               : AA17      : input  : 2.5 V             :         : 4         : N              
+VCCIO4                       : AA18      : power  :                   : 2.5V    : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AA19      :        :                   :         : 4         :                
+GNDA4                        : AA20      : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AA21      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AA22      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AA23      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AA24      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AA25      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AA26      :        :                   :         : 5         :                
+GND                          : AA27      : gnd    :                   :         :           :                
+VCCIO5                       : AA28      : power  :                   : 2.5V    : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB1       :        :                   :         : 2         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB2       :        :                   :         : 2         :                
+CONSTANT_4[38]               : AB3       : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[13]               : AB4       : input  : 2.5 V             :         : 2         : N              
+CURRENT_PC[9]                : AB5       : output : 2.5 V             :         : 2         : N              
+CURRENT_PC[8]                : AB6       : output : 2.5 V             :         : 2         : N              
+CURRENT_PC[1]                : AB7       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[46]               : AB8       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[42]               : AB9       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[28]               : AB10      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[25]               : AB11      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[55]               : AB12      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[62]               : AB13      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[3]                : AB14      : output : 2.5 V             :         : 3         : N              
+LOOK[42]                     : AB15      : output : 2.5 V             :         : 4         : N              
+PROBE[51]                    : AB16      : output : 2.5 V             :         : 4         : N              
+CONSTANT_4[28]               : AB17      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB18      :        :                   :         : 4         :                
+CONSTANT_4[4]                : AB19      : input  : 2.5 V             :         : 4         : N              
+CONSTANT_4[51]               : AB20      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB21      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB22      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB23      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB24      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB25      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB26      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB27      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB28      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC1       :        :                   :         : 2         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC2       :        :                   :         : 2         :                
+CONSTANT_4[24]               : AC3       : input  : 2.5 V             :         : 2         : N              
+CURRENT_PC[2]                : AC4       : output : 2.5 V             :         : 2         : N              
+CURRENT_PC[7]                : AC5       : output : 2.5 V             :         : 2         : N              
+GND                          : AC6       : gnd    :                   :         :           :                
+CONSTANT_4[59]               : AC7       : input  : 2.5 V             :         : 3         : N              
+CURRENT_PC[54]               : AC8       : output : 2.5 V             :         : 3         : N              
+GND                          : AC9       : gnd    :                   :         :           :                
+CURRENT_PC[45]               : AC10      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[39]               : AC11      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[49]               : AC12      : output : 2.5 V             :         : 3         : N              
+GND                          : AC13      : gnd    :                   :         :           :                
+CURRENT_PC[63]               : AC14      : output : 2.5 V             :         : 3         : N              
+PROBE[8]                     : AC15      : output : 2.5 V             :         : 4         : N              
+GND                          : AC16      : gnd    :                   :         :           :                
+LOOK[9]                      : AC17      : output : 2.5 V             :         : 4         : N              
+READ_VALUE[39]               : AC18      : output : 2.5 V             :         : 4         : N              
+READ_VALUE[59]               : AC19      : output : 2.5 V             :         : 4         : N              
+GND                          : AC20      : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC21      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC22      :        :                   :         : 4         :                
+GND                          : AC23      : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC24      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC25      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC26      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC27      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC28      :        :                   :         : 5         :                
+CONSTANT_4[3]                : AD1       : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[14]               : AD2       : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[9]                : AD3       : input  : 2.5 V             :         : 2         : N              
+CURRENT_PC[35]               : AD4       : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[37]               : AD5       : input  : 2.5 V             :         : 3         : N              
+VCCIO3                       : AD6       : power  :                   : 2.5V    : 3         :                
+CURRENT_PC[48]               : AD7       : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[54]               : AD8       : input  : 2.5 V             :         : 3         : N              
+VCCIO3                       : AD9       : power  :                   : 2.5V    : 3         :                
+CURRENT_PC[21]               : AD10      : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[34]               : AD11      : input  : 2.5 V             :         : 3         : N              
+CONSTANT_4[29]               : AD12      : input  : 2.5 V             :         : 3         : N              
+VCCIO3                       : AD13      : power  :                   : 2.5V    : 3         :                
+CURRENT_PC[60]               : AD14      : output : 2.5 V             :         : 3         : N              
+ADDRESS[24]                  : AD15      : output : 2.5 V             :         : 4         : N              
+VCCIO4                       : AD16      : power  :                   : 2.5V    : 4         :                
+READ_VALUE[27]               : AD17      : output : 2.5 V             :         : 4         : N              
+PROBE[30]                    : AD18      : output : 2.5 V             :         : 4         : N              
+CONSTANT_4[49]               : AD19      : input  : 2.5 V             :         : 4         : N              
+VCCIO4                       : AD20      : power  :                   : 2.5V    : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD21      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD22      :        :                   :         : 4         :                
+VCCIO4                       : AD23      : power  :                   : 2.5V    : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD24      :        :                   :         : 4         :                
+READ_VALUE[9]                : AD25      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD26      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD27      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD28      :        :                   :         : 5         :                
+CONSTANT_4[0]                : AE1       : input  : 2.5 V             :         : 2         : N              
+CURRENT_PC[0]                : AE2       : output : 2.5 V             :         : 2         : N              
+CURRENT_PC[19]               : AE3       : output : 2.5 V             :         : 2         : N              
+CURRENT_PC[22]               : AE4       : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[46]               : AE5       : input  : 2.5 V             :         : 3         : N              
+CONSTANT_4[41]               : AE6       : input  : 2.5 V             :         : 3         : N              
+CURRENT_PC[17]               : AE7       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[34]               : AE8       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[56]               : AE9       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[57]               : AE10      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[12]               : AE11      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[26]               : AE12      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[10]               : AE13      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[13]               : AE14      : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[27]               : AE15      : input  : 2.5 V             :         : 4         : N              
+PROBE[61]                    : AE16      : output : 2.5 V             :         : 4         : N              
+LOOK[47]                     : AE17      : output : 2.5 V             :         : 4         : N              
+READ_VALUE[2]                : AE18      : output : 2.5 V             :         : 4         : N              
+CONSTANT_4[43]               : AE19      : input  : 2.5 V             :         : 4         : N              
+READ_VALUE[23]               : AE20      : output : 2.5 V             :         : 4         : N              
+ADDRESS[29]                  : AE21      : output : 2.5 V             :         : 4         : N              
+CONSTANT_4[56]               : AE22      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE23      :        :                   :         : 4         :                
+CONSTANT_4[61]               : AE24      : input  : 2.5 V             :         : 4         : N              
+CONSTANT_4[48]               : AE25      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE26      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE27      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE28      :        :                   :         : 5         :                
+GND                          : AF1       : gnd    :                   :         :           :                
+CONSTANT_4[45]               : AF2       : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[30]               : AF3       : input  : 2.5 V             :         : 3         : N              
+CURRENT_PC[58]               : AF4       : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[39]               : AF5       : input  : 2.5 V             :         : 3         : N              
+CONSTANT_4[60]               : AF6       : input  : 2.5 V             :         : 3         : N              
+CURRENT_PC[43]               : AF7       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[44]               : AF8       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[32]               : AF9       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[38]               : AF10      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[37]               : AF11      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[15]               : AF12      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[6]                : AF13      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[50]               : AF14      : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[26]               : AF15      : input  : 2.5 V             :         : 4         : N              
+PROBE[53]                    : AF16      : output : 2.5 V             :         : 4         : N              
+READ_VALUE[61]               : AF17      : output : 2.5 V             :         : 4         : N              
+ADDRESS[40]                  : AF18      : output : 2.5 V             :         : 4         : N              
+READ_VALUE[6]                : AF19      : output : 2.5 V             :         : 4         : N              
+CONSTANT_4[12]               : AF20      : input  : 2.5 V             :         : 4         : N              
+READ_VALUE[34]               : AF21      : output : 2.5 V             :         : 4         : N              
+CONSTANT_4[52]               : AF22      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AF23      :        :                   :         : 4         :                
+READ_VALUE[49]               : AF24      : output : 2.5 V             :         : 4         : N              
+CONSTANT_4[55]               : AF25      : input  : 2.5 V             :         : 4         : N              
+LOOK[36]                     : AF26      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AF27      :        :                   :         : 5         :                
+GND                          : AF28      : gnd    :                   :         :           :                
+VCCIO2                       : AG1       : power  :                   : 2.5V    : 2         :                
+GND                          : AG2       : gnd    :                   :         :           :                
+CURRENT_PC[33]               : AG3       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[31]               : AG4       : output : 2.5 V             :         : 3         : N              
+GND                          : AG5       : gnd    :                   :         :           :                
+CONSTANT_4[19]               : AG6       : input  : 2.5 V             :         : 3         : N              
+CURRENT_PC[59]               : AG7       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[29]               : AG8       : output : 2.5 V             :         : 3         : N              
+GND                          : AG9       : gnd    :                   :         :           :                
+CURRENT_PC[14]               : AG10      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[4]                : AG11      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[47]               : AG12      : output : 2.5 V             :         : 3         : N              
+GND                          : AG13      : gnd    :                   :         :           :                
+GND+                         : AG14      :        :                   :         : 3         :                
+GND+                         : AG15      :        :                   :         : 4         :                
+GND                          : AG16      : gnd    :                   :         :           :                
+ADDRESS[34]                  : AG17      : output : 2.5 V             :         : 4         : N              
+CURRENT_PC[27]               : AG18      : output : 2.5 V             :         : 4         : N              
+CONSTANT_4[5]                : AG19      : input  : 2.5 V             :         : 4         : N              
+GND                          : AG20      : gnd    :                   :         :           :                
+PROBE[23]                    : AG21      : output : 2.5 V             :         : 4         : N              
+LOOK[22]                     : AG22      : output : 2.5 V             :         : 4         : N              
+ADDRESS[23]                  : AG23      : output : 2.5 V             :         : 4         : N              
+GND                          : AG24      : gnd    :                   :         :           :                
+LOOK[58]                     : AG25      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AG26      :        :                   :         : 4         :                
+GND                          : AG27      : gnd    :                   :         :           :                
+VCCIO5                       : AG28      : power  :                   : 2.5V    : 5         :                
+VCCIO3                       : AH2       : power  :                   : 2.5V    : 3         :                
+CURRENT_PC[40]               : AH3       : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[53]               : AH4       : input  : 2.5 V             :         : 3         : N              
+VCCIO3                       : AH5       : power  :                   : 2.5V    : 3         :                
+CURRENT_PC[61]               : AH6       : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[52]               : AH7       : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[58]               : AH8       : input  : 2.5 V             :         : 3         : N              
+VCCIO3                       : AH9       : power  :                   : 2.5V    : 3         :                
+CURRENT_PC[16]               : AH10      : output : 2.5 V             :         : 3         : N              
+CURRENT_PC[20]               : AH11      : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[6]                : AH12      : input  : 2.5 V             :         : 3         : N              
+VCCIO3                       : AH13      : power  :                   : 2.5V    : 3         :                
+GND+                         : AH14      :        :                   :         : 3         :                
+GND+                         : AH15      :        :                   :         : 4         :                
+VCCIO4                       : AH16      : power  :                   : 2.5V    : 4         :                
+ADDRESS[31]                  : AH17      : output : 2.5 V             :         : 4         : N              
+CURRENT_PC[23]               : AH18      : output : 2.5 V             :         : 4         : N              
+INSTRUCTION[1]               : AH19      : input  : 2.5 V             :         : 4         : N              
+VCCIO4                       : AH20      : power  :                   : 2.5V    : 4         :                
+PROBE[26]                    : AH21      : output : 2.5 V             :         : 4         : N              
+CONSTANT_4[57]               : AH22      : input  : 2.5 V             :         : 4         : N              
+READ_VALUE[4]                : AH23      : output : 2.5 V             :         : 4         : N              
+VCCIO4                       : AH24      : power  :                   : 2.5V    : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AH25      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AH26      :        :                   :         : 4         :                
+VCCIO4                       : AH27      : power  :                   : 2.5V    : 4         :                
+VCCIO1                       : B1        : power  :                   : 2.5V    : 1         :                
+GND                          : B2        : gnd    :                   :         :           :                
+READ_VALUE[7]                : B3        : output : 2.5 V             :         : 8         : N              
+READ_VALUE[30]               : B4        : output : 2.5 V             :         : 8         : N              
+GND                          : B5        : gnd    :                   :         :           :                
+INSTRUCTION[20]              : B6        : input  : 2.5 V             :         : 8         : N              
+ADDRESS[14]                  : B7        : output : 2.5 V             :         : 8         : N              
+INSTRUCTION[29]              : B8        : input  : 2.5 V             :         : 8         : N              
+GND                          : B9        : gnd    :                   :         :           :                
+PROBE[14]                    : B10       : output : 2.5 V             :         : 8         : N              
+LOOK[14]                     : B11       : output : 2.5 V             :         : 8         : N              
+GND                          : B12       : gnd    :                   :         :           :                
+GND                          : B13       : gnd    :                   :         :           :                
+GND+                         : B14       :        :                   :         : 8         :                
+GND+                         : B15       :        :                   :         : 7         :                
+GND                          : B16       : gnd    :                   :         :           :                
+ADDRESS[28]                  : B17       : output : 2.5 V             :         : 7         : N              
+LOOK[23]                     : B18       : output : 2.5 V             :         : 7         : N              
+ADDRESS[56]                  : B19       : output : 2.5 V             :         : 7         : N              
+GND                          : B20       : gnd    :                   :         :           :                
+READ_VALUE[28]               : B21       : output : 2.5 V             :         : 7         : N              
+PROBE[55]                    : B22       : output : 2.5 V             :         : 7         : N              
+ADDRESS[46]                  : B23       : output : 2.5 V             :         : 7         : N              
+GND                          : B24       : gnd    :                   :         :           :                
+READ_VALUE[31]               : B25       : output : 2.5 V             :         : 7         : N              
+READ_VALUE[58]               : B26       : output : 2.5 V             :         : 7         : N              
+GND                          : B27       : gnd    :                   :         :           :                
+VCCIO6                       : B28       : power  :                   : 2.5V    : 6         :                
+GND                          : C1        : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : C2        :        :                   :         : 1         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : C3        :        :                   :         : 8         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : C4        :        :                   :         : 8         :                
+READ_VALUE[14]               : C5        : output : 2.5 V             :         : 8         : N              
+READ_VALUE[18]               : C6        : output : 2.5 V             :         : 8         : N              
+INSTRUCTION[11]              : C7        : input  : 2.5 V             :         : 8         : N              
+INSTRUCTION[19]              : C8        : input  : 2.5 V             :         : 8         : N              
+LOOK[2]                      : C9        : output : 2.5 V             :         : 8         : N              
+PROBE[22]                    : C10       : output : 2.5 V             :         : 8         : N              
+LOOK[27]                     : C11       : output : 2.5 V             :         : 8         : N              
+PROBE[16]                    : C12       : output : 2.5 V             :         : 8         : N              
+ADDRESS[30]                  : C13       : output : 2.5 V             :         : 8         : N              
+ADDRESS[20]                  : C14       : output : 2.5 V             :         : 8         : N              
+ADDRESS[47]                  : C15       : output : 2.5 V             :         : 7         : N              
+ADDRESS[3]                   : C16       : output : 2.5 V             :         : 7         : N              
+ADDRESS[51]                  : C17       : output : 2.5 V             :         : 7         : N              
+PROBE[58]                    : C18       : output : 2.5 V             :         : 7         : N              
+LOOK[46]                     : C19       : output : 2.5 V             :         : 7         : N              
+LOOK[61]                     : C20       : output : 2.5 V             :         : 7         : N              
+LOOK[38]                     : C21       : output : 2.5 V             :         : 7         : N              
+READ_VALUE[33]               : C22       : output : 2.5 V             :         : 7         : N              
+LOOK[24]                     : C23       : output : 2.5 V             :         : 7         : N              
+LOOK[28]                     : C24       : output : 2.5 V             :         : 7         : N              
+READ_VALUE[44]               : C25       : output : 2.5 V             :         : 7         : N              
+READ_VALUE[32]               : C26       : output : 2.5 V             :         : 7         : N              
+LOOK[13]                     : C27       : output : 2.5 V             :         : 6         : N              
+GND                          : C28       : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : D1        :        :                   :         : 1         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : D2        :        :                   :         : 1         :                
+GND                          : D3        : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : D4        :        :                   :         : 8         :                
+LOOK[16]                     : D5        : output : 2.5 V             :         : 8         : N              
+LOOK[0]                      : D6        : output : 2.5 V             :         : 8         : N              
+ADDRESS[11]                  : D7        : output : 2.5 V             :         : 8         : N              
+INSTRUCTION[5]               : D8        : input  : 2.5 V             :         : 8         : N              
+LOOK[5]                      : D9        : output : 2.5 V             :         : 8         : N              
+ADDRESS[17]                  : D10       : output : 2.5 V             :         : 8         : N              
+READ_VALUE[17]               : D11       : output : 2.5 V             :         : 8         : N              
+PROBE[24]                    : D12       : output : 2.5 V             :         : 8         : N              
+ADDRESS[4]                   : D13       : output : 2.5 V             :         : 8         : N              
+PROBE[2]                     : D14       : output : 2.5 V             :         : 8         : N              
+PROBE[6]                     : D15       : output : 2.5 V             :         : 7         : N              
+ADDRESS[58]                  : D16       : output : 2.5 V             :         : 7         : N              
+ADDRESS[62]                  : D17       : output : 2.5 V             :         : 7         : N              
+ADDRESS[36]                  : D18       : output : 2.5 V             :         : 7         : N              
+ADDRESS[45]                  : D19       : output : 2.5 V             :         : 7         : N              
+ADDRESS[57]                  : D20       : output : 2.5 V             :         : 7         : N              
+READ_VALUE[54]               : D21       : output : 2.5 V             :         : 7         : N              
+READ_VALUE[12]               : D22       : output : 2.5 V             :         : 7         : N              
+ADDRESS[21]                  : D23       : output : 2.5 V             :         : 7         : N              
+LOOK[25]                     : D24       : output : 2.5 V             :         : 7         : N              
+INSTRUCTION[21]              : D25       : input  : 2.5 V             :         : 7         : N              
+READ_VALUE[52]               : D26       : output : 2.5 V             :         : 6         : N              
+READ_VALUE[55]               : D27       : output : 2.5 V             :         : 6         : N              
+PROBE[15]                    : D28       : output : 2.5 V             :         : 6         : N              
+INSTRUCTION[27]              : E1        : input  : 2.5 V             :         : 1         : N              
+~ALTERA_FLASH_nCE_nCSO~ / RESERVED_INPUT_WITH_WEAK_PULLUP : E2        : input  : 2.5 V             :         : 1         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : E3        :        :                   :         : 1         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : E4        :        :                   :         : 8         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : E5        :        :                   :         : 8         :                
+VCCIO8                       : E6        : power  :                   : 2.5V    : 8         :                
+LOOK[10]                     : E7        : output : 2.5 V             :         : 8         : N              
+READ_VALUE[5]                : E8        : output : 2.5 V             :         : 8         : N              
+VCCIO8                       : E9        : power  :                   : 2.5V    : 8         :                
+INSTRUCTION[6]               : E10       : input  : 2.5 V             :         : 8         : N              
+ADDRESS[16]                  : E11       : output : 2.5 V             :         : 8         : N              
+PROBE[18]                    : E12       : output : 2.5 V             :         : 8         : N              
+VCCIO8                       : E13       : power  :                   : 2.5V    : 8         :                
+PROBE[7]                     : E14       : output : 2.5 V             :         : 8         : N              
+ADDRESS[37]                  : E15       : output : 2.5 V             :         : 7         : N              
+VCCIO7                       : E16       : power  :                   : 2.5V    : 7         :                
+ADDRESS[48]                  : E17       : output : 2.5 V             :         : 7         : N              
+LOOK[52]                     : E18       : output : 2.5 V             :         : 7         : N              
+READ_VALUE[45]               : E19       : output : 2.5 V             :         : 7         : N              
+VCCIO7                       : E20       : power  :                   : 2.5V    : 7         :                
+READ_VALUE[36]               : E21       : output : 2.5 V             :         : 7         : N              
+LOOK[8]                      : E22       : output : 2.5 V             :         : 7         : N              
+VCCIO7                       : E23       : power  :                   : 2.5V    : 7         :                
+READ_VALUE[57]               : E24       : output : 2.5 V             :         : 7         : N              
+ADDRESS[59]                  : E25       : output : 2.5 V             :         : 7         : N              
+LOOK[17]                     : E26       : output : 2.5 V             :         : 6         : N              
+READ_VALUE[38]               : E27       : output : 2.5 V             :         : 6         : N              
+PROBE[0]                     : E28       : output : 2.5 V             :         : 6         : N              
+READ_VALUE[47]               : F1        : output : 2.5 V             :         : 1         : N              
+INSTRUCTION[2]               : F2        : input  : 2.5 V             :         : 1         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : F3        :        :                   :         : 1         :                
+~ALTERA_ASDO_DATA1~ / RESERVED_INPUT_WITH_WEAK_PULLUP : F4        : input  : 2.5 V             :         : 1         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : F5        :        :                   :         : 1         :                
+GND                          : F6        : gnd    :                   :         :           :                
+LOOK[37]                     : F7        : output : 2.5 V             :         : 8         : N              
+LOOK[3]                      : F8        : output : 2.5 V             :         : 8         : N              
+GND                          : F9        : gnd    :                   :         :           :                
+INSTRUCTION[7]               : F10       : input  : 2.5 V             :         : 8         : N              
+ADDRESS[13]                  : F11       : output : 2.5 V             :         : 8         : N              
+ADDRESS[27]                  : F12       : output : 2.5 V             :         : 8         : N              
+GND                          : F13       : gnd    :                   :         :           :                
+PROBE[25]                    : F14       : output : 2.5 V             :         : 8         : N              
+ADDRESS[25]                  : F15       : output : 2.5 V             :         : 7         : N              
+GND                          : F16       : gnd    :                   :         :           :                
+PROBE[35]                    : F17       : output : 2.5 V             :         : 7         : N              
+LOOK[29]                     : F18       : output : 2.5 V             :         : 7         : N              
+INSTRUCTION[22]              : F19       : input  : 2.5 V             :         : 7         : N              
+GND                          : F20       : gnd    :                   :         :           :                
+READ_VALUE[51]               : F21       : output : 2.5 V             :         : 7         : N              
+READ_VALUE[22]               : F22       : output : 2.5 V             :         : 7         : N              
+GND                          : F23       : gnd    :                   :         :           :                
+LOOK[51]                     : F24       : output : 2.5 V             :         : 6         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : F25       :        :                   :         : 6         :                
+LOOK[4]                      : F26       : output : 2.5 V             :         : 6         : N              
+LOOK[15]                     : F27       : output : 2.5 V             :         : 6         : N              
+ADDRESS[19]                  : F28       : output : 2.5 V             :         : 6         : N              
+LOOK[21]                     : G1        : output : 2.5 V             :         : 1         : N              
+ADDRESS[9]                   : G2        : output : 2.5 V             :         : 1         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : G3        :        :                   :         : 1         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : G4        :        :                   :         : 1         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : G5        :        :                   :         : 1         :                
+READ_VALUE[11]               : G6        : output : 2.5 V             :         : 1         : N              
+LOOK[1]                      : G7        : output : 2.5 V             :         : 8         : N              
+ADDRESS[0]                   : G8        : output : 2.5 V             :         : 8         : N              
+ADDRESS[49]                  : G9        : output : 2.5 V             :         : 8         : N              
+READ_VALUE[15]               : G10       : output : 2.5 V             :         : 8         : N              
+LOOK[7]                      : G11       : output : 2.5 V             :         : 8         : N              
+LOOK[12]                     : G12       : output : 2.5 V             :         : 8         : N              
+INSTRUCTION[31]              : G13       : input  : 2.5 V             :         : 8         : N              
+PROBE[27]                    : G14       : output : 2.5 V             :         : 8         : N              
+PROBE[46]                    : G15       : output : 2.5 V             :         : 7         : N              
+ADDRESS[22]                  : G16       : output : 2.5 V             :         : 7         : N              
+LOOK[39]                     : G17       : output : 2.5 V             :         : 7         : N              
+PROBE[47]                    : G18       : output : 2.5 V             :         : 7         : N              
+PROBE[52]                    : G19       : output : 2.5 V             :         : 7         : N              
+ADDRESS[42]                  : G20       : output : 2.5 V             :         : 7         : N              
+ADDRESS[8]                   : G21       : output : 2.5 V             :         : 7         : N              
+PROBE[56]                    : G22       : output : 2.5 V             :         : 7         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : G23       :        :                   :         : 6         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : G24       :        :                   :         : 6         :                
+LOOK[62]                     : G25       : output : 2.5 V             :         : 6         : N              
+LOOK[32]                     : G26       : output : 2.5 V             :         : 6         : N              
+PROBE[62]                    : G27       : output : 2.5 V             :         : 6         : N              
+PROBE[38]                    : G28       : output : 2.5 V             :         : 6         : N              
+VCCIO1                       : H1        : power  :                   : 2.5V    : 1         :                
+GND                          : H2        : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : H3        :        :                   :         : 1         :                
+INSTRUCTION[14]              : H4        : input  : 2.5 V             :         : 1         : N              
+READ_VALUE[24]               : H5        : output : 2.5 V             :         : 1         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : H6        :        :                   :         : 1         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : H7        :        :                   :         : 1         :                
+INSTRUCTION[13]              : H8        : input  : 2.5 V             :         : 8         : N              
+GNDA3                        : H9        : gnd    :                   :         :           :                
+INSTRUCTION[9]               : H10       : input  : 2.5 V             :         : 8         : N              
+VCCIO8                       : H11       : power  :                   : 2.5V    : 8         :                
+INSTRUCTION[8]               : H12       : input  : 2.5 V             :         : 8         : N              
+ADDRESS[18]                  : H13       : output : 2.5 V             :         : 8         : N              
+PROBE[9]                     : H14       : output : 2.5 V             :         : 8         : N              
+PROBE[37]                    : H15       : output : 2.5 V             :         : 7         : N              
+PROBE[63]                    : H16       : output : 2.5 V             :         : 7         : N              
+ADDRESS[7]                   : H17       : output : 2.5 V             :         : 7         : N              
+VCCIO7                       : H18       : power  :                   : 2.5V    : 7         :                
+ADDRESS[41]                  : H19       : output : 2.5 V             :         : 7         : N              
+GNDA2                        : H20       : gnd    :                   :         :           :                
+PROBE[41]                    : H21       : output : 2.5 V             :         : 7         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : H22       :        :                   :         : 6         :                
+READ_VALUE[40]               : H23       : output : 2.5 V             :         : 6         : N              
+INSTRUCTION[15]              : H24       : input  : 2.5 V             :         : 6         : N              
+LOOK[31]                     : H25       : output : 2.5 V             :         : 6         : N              
+PROBE[43]                    : H26       : output : 2.5 V             :         : 6         : N              
+GND                          : H27       : gnd    :                   :         :           :                
+VCCIO6                       : H28       : power  :                   : 2.5V    : 6         :                
+clock                        : J1        : input  : 2.5 V             :         : 1         : N              
+GND                          : J2        : gnd    :                   :         :           :                
+INSTRUCTION[28]              : J3        : input  : 2.5 V             :         : 1         : N              
+INSTRUCTION[26]              : J4        : input  : 2.5 V             :         : 1         : N              
+INSTRUCTION[0]               : J5        : input  : 2.5 V             :         : 1         : N              
+INSTRUCTION[4]               : J6        : input  : 2.5 V             :         : 1         : N              
+INSTRUCTION[3]               : J7        : input  : 2.5 V             :         : 1         : N              
+VCCA3                        : J8        : power  :                   : 2.5V    :           :                
+VCCD_PLL3                    : J9        : power  :                   : 1.0V    :           :                
+INSTRUCTION[24]              : J10       : input  : 2.5 V             :         : 8         : N              
+GND                          : J11       : gnd    :                   :         :           :                
+LOOK[11]                     : J12       : output : 2.5 V             :         : 8         : N              
+PROBE[54]                    : J13       : output : 2.5 V             :         : 8         : N              
+PROBE[12]                    : J14       : output : 2.5 V             :         : 8         : N              
+ADDRESS[35]                  : J15       : output : 2.5 V             :         : 7         : N              
+PROBE[28]                    : J16       : output : 2.5 V             :         : 7         : N              
+PROBE[48]                    : J17       : output : 2.5 V             :         : 7         : N              
+GND                          : J18       : gnd    :                   :         :           :                
+ADDRESS[55]                  : J19       : output : 2.5 V             :         : 7         : N              
+VCCD_PLL2                    : J20       : power  :                   : 1.0V    :           :                
+VCCA2                        : J21       : power  :                   : 2.5V    :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : J22       :        :                   :         : 6         :                
+LOOK[41]                     : J23       : output : 2.5 V             :         : 6         : N              
+READ_VALUE[19]               : J24       : output : 2.5 V             :         : 6         : N              
+PROBE[29]                    : J25       : output : 2.5 V             :         : 6         : N              
+READ_VALUE[16]               : J26       : output : 2.5 V             :         : 6         : N              
+GND+                         : J27       :        :                   :         : 6         :                
+GND+                         : J28       :        :                   :         : 6         :                
+LOOK[26]                     : K1        : output : 2.5 V             :         : 1         : N              
+PROBE[5]                     : K2        : output : 2.5 V             :         : 1         : N              
+READ_VALUE[60]               : K3        : output : 2.5 V             :         : 1         : N              
+PROBE[11]                    : K4        : output : 2.5 V             :         : 1         : N              
+VCCIO1                       : K5        : power  :                   : 2.5V    : 1         :                
+GND                          : K6        : gnd    :                   :         :           :                
+READ_VALUE[0]                : K7        : output : 2.5 V             :         : 1         : N              
+READ_VALUE[3]                : K8        : output : 2.5 V             :         : 1         : N              
+VCCINT                       : K9        : power  :                   : 1.0V    :           :                
+GND                          : K10       : gnd    :                   :         :           :                
+VCCINT                       : K11       : power  :                   : 1.0V    :           :                
+GND                          : K12       : gnd    :                   :         :           :                
+VCCINT                       : K13       : power  :                   : 1.0V    :           :                
+GND                          : K14       : gnd    :                   :         :           :                
+VCCINT                       : K15       : power  :                   : 1.0V    :           :                
+GND                          : K16       : gnd    :                   :         :           :                
+VCCINT                       : K17       : power  :                   : 1.0V    :           :                
+GND                          : K18       : gnd    :                   :         :           :                
+VCCINT                       : K19       : power  :                   : 1.0V    :           :                
+GND                          : K20       : gnd    :                   :         :           :                
+READ_VALUE[8]                : K21       : output : 2.5 V             :         : 6         : N              
+READ_VALUE[63]               : K22       : output : 2.5 V             :         : 6         : N              
+GND                          : K23       : gnd    :                   :         :           :                
+VCCIO6                       : K24       : power  :                   : 2.5V    : 6         :                
+PROBE[32]                    : K25       : output : 2.5 V             :         : 6         : N              
+PROBE[3]                     : K26       : output : 2.5 V             :         : 6         : N              
+PROBE[20]                    : K27       : output : 2.5 V             :         : 6         : N              
+INSTRUCTION[16]              : K28       : input  : 2.5 V             :         : 6         : N              
+ADDRESS[6]                   : L1        : output : 2.5 V             :         : 1         : N              
+ADDRESS[33]                  : L2        : output : 2.5 V             :         : 1         : N              
+PROBE[19]                    : L3        : output : 2.5 V             :         : 1         : N              
+PROBE[1]                     : L4        : output : 2.5 V             :         : 1         : N              
+INSTRUCTION[17]              : L5        : input  : 2.5 V             :         : 1         : N              
+PROBE[34]                    : L6        : output : 2.5 V             :         : 1         : N              
+PROBE[39]                    : L7        : output : 2.5 V             :         : 1         : N              
+ADDRESS[1]                   : L8        : output : 2.5 V             :         : 1         : N              
+GND                          : L9        : gnd    :                   :         :           :                
+VCCINT                       : L10       : power  :                   : 1.0V    :           :                
+GND                          : L11       : gnd    :                   :         :           :                
+VCCINT                       : L12       : power  :                   : 1.0V    :           :                
+GND                          : L13       : gnd    :                   :         :           :                
+VCCINT                       : L14       : power  :                   : 1.0V    :           :                
+GND                          : L15       : gnd    :                   :         :           :                
+VCCINT                       : L16       : power  :                   : 1.0V    :           :                
+GND                          : L17       : gnd    :                   :         :           :                
+VCCINT                       : L18       : power  :                   : 1.0V    :           :                
+GND                          : L19       : gnd    :                   :         :           :                
+VCCINT                       : L20       : power  :                   : 1.0V    :           :                
+READ_VALUE[41]               : L21       : output : 2.5 V             :         : 6         : N              
+LOOK[49]                     : L22       : output : 2.5 V             :         : 6         : N              
+READ_VALUE[42]               : L23       : output : 2.5 V             :         : 6         : N              
+LOOK[6]                      : L24       : output : 2.5 V             :         : 6         : N              
+PROBE[31]                    : L25       : output : 2.5 V             :         : 6         : N              
+ADDRESS[10]                  : L26       : output : 2.5 V             :         : 6         : N              
+ADDRESS[12]                  : L27       : output : 2.5 V             :         : 6         : N              
+READ_VALUE[53]               : L28       : output : 2.5 V             :         : 6         : N              
+READ_VALUE[1]                : M1        : output : 2.5 V             :         : 1         : N              
+ADDRESS[54]                  : M2        : output : 2.5 V             :         : 1         : N              
+PROBE[21]                    : M3        : output : 2.5 V             :         : 1         : N              
+PROBE[10]                    : M4        : output : 2.5 V             :         : 1         : N              
+PROBE[60]                    : M5        : output : 2.5 V             :         : 1         : N              
+nSTATUS                      : M6        :        :                   :         : 1         :                
+INSTRUCTION[30]              : M7        : input  : 2.5 V             :         : 1         : N              
+ADDRESS[50]                  : M8        : output : 2.5 V             :         : 1         : N              
+VCCINT                       : M9        : power  :                   : 1.0V    :           :                
+GND                          : M10       : gnd    :                   :         :           :                
+VCCINT                       : M11       : power  :                   : 1.0V    :           :                
+GND                          : M12       : gnd    :                   :         :           :                
+VCCINT                       : M13       : power  :                   : 1.0V    :           :                
+GND                          : M14       : gnd    :                   :         :           :                
+VCCINT                       : M15       : power  :                   : 1.0V    :           :                
+GND                          : M16       : gnd    :                   :         :           :                
+VCCINT                       : M17       : power  :                   : 1.0V    :           :                
+GND                          : M18       : gnd    :                   :         :           :                
+VCCINT                       : M19       : power  :                   : 1.0V    :           :                
+GND                          : M20       : gnd    :                   :         :           :                
+PROBE[40]                    : M21       : output : 2.5 V             :         : 6         : N              
+MSEL2                        : M22       :        :                   :         : 6         :                
+PROBE[33]                    : M23       : output : 2.5 V             :         : 6         : N              
+PROBE[49]                    : M24       : output : 2.5 V             :         : 6         : N              
+READ_VALUE[21]               : M25       : output : 2.5 V             :         : 6         : N              
+LOOK[35]                     : M26       : output : 2.5 V             :         : 6         : N              
+LOOK[54]                     : M27       : output : 2.5 V             :         : 6         : N              
+PROBE[44]                    : M28       : output : 2.5 V             :         : 6         : N              
+VCCIO1                       : N1        : power  :                   : 2.5V    : 1         :                
+GND                          : N2        : gnd    :                   :         :           :                
+READ_VALUE[46]               : N3        : output : 2.5 V             :         : 1         : N              
+LOOK[33]                     : N4        : output : 2.5 V             :         : 1         : N              
+VCCIO1                       : N5        : power  :                   : 2.5V    : 1         :                
+GND                          : N6        : gnd    :                   :         :           :                
+~ALTERA_DATA0~ / RESERVED_INPUT_WITH_WEAK_PULLUP : N7        : input  : 2.5 V             :         : 1         : N              
+PROBE[50]                    : N8        : output : 2.5 V             :         : 1         : N              
+GND                          : N9        : gnd    :                   :         :           :                
+VCCINT                       : N10       : power  :                   : 1.0V    :           :                
+GND                          : N11       : gnd    :                   :         :           :                
+VCCINT                       : N12       : power  :                   : 1.0V    :           :                
+GND                          : N13       : gnd    :                   :         :           :                
+VCCINT                       : N14       : power  :                   : 1.0V    :           :                
+GND                          : N15       : gnd    :                   :         :           :                
+VCCINT                       : N16       : power  :                   : 1.0V    :           :                
+GND                          : N17       : gnd    :                   :         :           :                
+VCCINT                       : N18       : power  :                   : 1.0V    :           :                
+GND                          : N19       : gnd    :                   :         :           :                
+VCCINT                       : N20       : power  :                   : 1.0V    :           :                
+PROBE[13]                    : N21       : output : 2.5 V             :         : 6         : N              
+MSEL0                        : N22       :        :                   :         : 6         :                
+GND                          : N23       : gnd    :                   :         :           :                
+VCCIO6                       : N24       : power  :                   : 2.5V    : 6         :                
+READ_VALUE[13]               : N25       : output : 2.5 V             :         : 6         : N              
+ADDRESS[60]                  : N26       : output : 2.5 V             :         : 6         : N              
+GND                          : N27       : gnd    :                   :         :           :                
+VCCIO6                       : N28       : power  :                   : 2.5V    : 6         :                
+LOOK[20]                     : P1        : output : 2.5 V             :         : 1         : N              
+ADDRESS[53]                  : P2        : output : 2.5 V             :         : 1         : N              
+~ALTERA_DCLK~                : P3        : output : 2.5 V             :         : 1         : N              
+nCONFIG                      : P4        :        :                   :         : 1         :                
+TCK                          : P5        : input  :                   :         : 1         :                
+TDO                          : P6        : output :                   :         : 1         :                
+TDI                          : P7        : input  :                   :         : 1         :                
+TMS                          : P8        : input  :                   :         : 1         :                
+VCCINT                       : P9        : power  :                   : 1.0V    :           :                
+GND                          : P10       : gnd    :                   :         :           :                
+VCCINT                       : P11       : power  :                   : 1.0V    :           :                
+GND                          : P12       : gnd    :                   :         :           :                
+VCCINT                       : P13       : power  :                   : 1.0V    :           :                
+GND                          : P14       : gnd    :                   :         :           :                
+VCCINT                       : P15       : power  :                   : 1.0V    :           :                
+GND                          : P16       : gnd    :                   :         :           :                
+VCCINT                       : P17       : power  :                   : 1.0V    :           :                
+GND                          : P18       : gnd    :                   :         :           :                
+VCCINT                       : P19       : power  :                   : 1.0V    :           :                
+GND                          : P20       : gnd    :                   :         :           :                
+LOOK[43]                     : P21       : output : 2.5 V             :         : 5         : N              
+MSEL3                        : P22       :        :                   :         : 6         :                
+MSEL1                        : P23       :        :                   :         : 6         :                
+CONF_DONE                    : P24       :        :                   :         : 6         :                
+PROBE[57]                    : P25       : output : 2.5 V             :         : 6         : N              
+LOOK[63]                     : P26       : output : 2.5 V             :         : 6         : N              
+ADDRESS[32]                  : P27       : output : 2.5 V             :         : 6         : N              
+~ALTERA_nCEO~ / RESERVED_OUTPUT_OPEN_DRAIN : P28       : output : 2.5 V             :         : 6         : N              
+ADDRESS[38]                  : R1        : output : 2.5 V             :         : 2         : N              
+ADDRESS[61]                  : R2        : output : 2.5 V             :         : 2         : N              
+READ_VALUE[10]               : R3        : output : 2.5 V             :         : 2         : N              
+ADDRESS[43]                  : R4        : output : 2.5 V             :         : 2         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : R5        :        :                   :         : 2         :                
+INSTRUCTION[12]              : R6        : input  : 2.5 V             :         : 2         : N              
+READ_VALUE[20]               : R7        : output : 2.5 V             :         : 2         : N              
+nCE                          : R8        :        :                   :         : 1         :                
+GND                          : R9        : gnd    :                   :         :           :                
+VCCINT                       : R10       : power  :                   : 1.0V    :           :                
+GND                          : R11       : gnd    :                   :         :           :                
+VCCINT                       : R12       : power  :                   : 1.0V    :           :                
+GND                          : R13       : gnd    :                   :         :           :                
+VCCINT                       : R14       : power  :                   : 1.0V    :           :                
+GND                          : R15       : gnd    :                   :         :           :                
+VCCINT                       : R16       : power  :                   : 1.0V    :           :                
+GND                          : R17       : gnd    :                   :         :           :                
+VCCINT                       : R18       : power  :                   : 1.0V    :           :                
+GND                          : R19       : gnd    :                   :         :           :                
+VCCINT                       : R20       : power  :                   : 1.0V    :           :                
+LOOK[34]                     : R21       : output : 2.5 V             :         : 5         : N              
+LOOK[53]                     : R22       : output : 2.5 V             :         : 5         : N              
+PROBE[36]                    : R23       : output : 2.5 V             :         : 5         : N              
+ADDRESS[44]                  : R24       : output : 2.5 V             :         : 5         : N              
+READ_VALUE[43]               : R25       : output : 2.5 V             :         : 5         : N              
+LOOK[18]                     : R26       : output : 2.5 V             :         : 5         : N              
+READ_VALUE[48]               : R27       : output : 2.5 V             :         : 5         : N              
+LOOK[45]                     : R28       : output : 2.5 V             :         : 5         : N              
+VCCIO2                       : T1        : power  :                   : 2.5V    : 2         :                
+GND                          : T2        : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : T3        :        :                   :         : 2         :                
+READ_VALUE[37]               : T4        : output : 2.5 V             :         : 2         : N              
+VCCIO2                       : T5        : power  :                   : 2.5V    : 2         :                
+GND                          : T6        : gnd    :                   :         :           :                
+INSTRUCTION[25]              : T7        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[36]               : T8        : input  : 2.5 V             :         : 2         : N              
+VCCINT                       : T9        : power  :                   : 1.0V    :           :                
+GND                          : T10       : gnd    :                   :         :           :                
+VCCINT                       : T11       : power  :                   : 1.0V    :           :                
+GND                          : T12       : gnd    :                   :         :           :                
+VCCINT                       : T13       : power  :                   : 1.0V    :           :                
+GND                          : T14       : gnd    :                   :         :           :                
+VCCINT                       : T15       : power  :                   : 1.0V    :           :                
+GND                          : T16       : gnd    :                   :         :           :                
+VCCINT                       : T17       : power  :                   : 1.0V    :           :                
+GND                          : T18       : gnd    :                   :         :           :                
+VCCINT                       : T19       : power  :                   : 1.0V    :           :                
+GND                          : T20       : gnd    :                   :         :           :                
+LOOK[60]                     : T21       : output : 2.5 V             :         : 5         : N              
+READ_VALUE[35]               : T22       : output : 2.5 V             :         : 5         : N              
+GND                          : T23       : gnd    :                   :         :           :                
+VCCIO5                       : T24       : power  :                   : 2.5V    : 5         :                
+READ_VALUE[62]               : T25       : output : 2.5 V             :         : 5         : N              
+READ_VALUE[29]               : T26       : output : 2.5 V             :         : 5         : N              
+GND                          : T27       : gnd    :                   :         :           :                
+VCCIO5                       : T28       : power  :                   : 2.5V    : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : U1        :        :                   :         : 2         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : U2        :        :                   :         : 2         :                
+ADDRESS[2]                   : U3        : output : 2.5 V             :         : 2         : N              
+LOOK[57]                     : U4        : output : 2.5 V             :         : 2         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : U5        :        :                   :         : 2         :                
+CURRENT_PC[30]               : U6        : output : 2.5 V             :         : 2         : N              
+CONSTANT_4[32]               : U7        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[20]               : U8        : input  : 2.5 V             :         : 2         : N              
+GND                          : U9        : gnd    :                   :         :           :                
+VCCINT                       : U10       : power  :                   : 1.0V    :           :                
+GND                          : U11       : gnd    :                   :         :           :                
+VCCINT                       : U12       : power  :                   : 1.0V    :           :                
+GND                          : U13       : gnd    :                   :         :           :                
+VCCINT                       : U14       : power  :                   : 1.0V    :           :                
+GND                          : U15       : gnd    :                   :         :           :                
+VCCINT                       : U16       : power  :                   : 1.0V    :           :                
+GND                          : U17       : gnd    :                   :         :           :                
+VCCINT                       : U18       : power  :                   : 1.0V    :           :                
+GND                          : U19       : gnd    :                   :         :           :                
+VCCINT                       : U20       : power  :                   : 1.0V    :           :                
+READ_VALUE[50]               : U21       : output : 2.5 V             :         : 5         : N              
+LOOK[48]                     : U22       : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : U23       :        :                   :         : 5         :                
+LOOK[50]                     : U24       : output : 2.5 V             :         : 5         : N              
+READ_VALUE[56]               : U25       : output : 2.5 V             :         : 5         : N              
+LOOK[30]                     : U26       : output : 2.5 V             :         : 5         : N              
+LOOK[59]                     : U27       : output : 2.5 V             :         : 5         : N              
+READ_VALUE[26]               : U28       : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : V1        :        :                   :         : 2         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : V2        :        :                   :         : 2         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : V3        :        :                   :         : 2         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : V4        :        :                   :         : 2         :                
+CONSTANT_4[8]                : V5        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[7]                : V6        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[23]               : V7        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[16]               : V8        : input  : 2.5 V             :         : 2         : N              
+VCCINT                       : V9        : power  :                   : 1.0V    :           :                
+GND                          : V10       : gnd    :                   :         :           :                
+VCCINT                       : V11       : power  :                   : 1.0V    :           :                
+GND                          : V12       : gnd    :                   :         :           :                
+VCCINT                       : V13       : power  :                   : 1.0V    :           :                
+GND                          : V14       : gnd    :                   :         :           :                
+VCCINT                       : V15       : power  :                   : 1.0V    :           :                
+GND                          : V16       : gnd    :                   :         :           :                
+VCCINT                       : V17       : power  :                   : 1.0V    :           :                
+GND                          : V18       : gnd    :                   :         :           :                
+VCCINT                       : V19       : power  :                   : 1.0V    :           :                
+GND                          : V20       : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : V21       :        :                   :         : 5         :                
+LOOK[55]                     : V22       : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : V23       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : V24       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : V25       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : V26       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : V27       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : V28       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : W1        :        :                   :         : 2         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : W2        :        :                   :         : 2         :                
+CONSTANT_4[42]               : W3        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[18]               : W4        : input  : 2.5 V             :         : 2         : N              
+VCCIO2                       : W5        : power  :                   : 2.5V    : 2         :                
+GND                          : W6        : gnd    :                   :         :           :                
+CONSTANT_4[15]               : W7        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[22]               : W8        : input  : 2.5 V             :         : 2         : N              
+GND                          : W9        : gnd    :                   :         :           :                
+VCCINT                       : W10       : power  :                   : 1.0V    :           :                
+GND                          : W11       : gnd    :                   :         :           :                
+VCCINT                       : W12       : power  :                   : 1.0V    :           :                
+GND                          : W13       : gnd    :                   :         :           :                
+VCCINT                       : W14       : power  :                   : 1.0V    :           :                
+GND                          : W15       : gnd    :                   :         :           :                
+VCCINT                       : W16       : power  :                   : 1.0V    :           :                
+GND                          : W17       : gnd    :                   :         :           :                
+VCCINT                       : W18       : power  :                   : 1.0V    :           :                
+GND                          : W19       : gnd    :                   :         :           :                
+VCCINT                       : W20       : power  :                   : 1.0V    :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : W21       :        :                   :         : 5         :                
+ADDRESS[39]                  : W22       : output : 2.5 V             :         : 5         : N              
+GND                          : W23       : gnd    :                   :         :           :                
+VCCIO5                       : W24       : power  :                   : 2.5V    : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : W25       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : W26       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : W27       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : W28       :        :                   :         : 5         :                
+CONSTANT_4[62]               : Y1        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[63]               : Y2        : input  : 2.5 V             :         : 2         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : Y3        :        :                   :         : 2         :                
+CONSTANT_4[10]               : Y4        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[1]                : Y5        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[2]                : Y6        : input  : 2.5 V             :         : 2         : N              
+CONSTANT_4[17]               : Y7        : input  : 2.5 V             :         : 2         : N              
+VCCA1                        : Y8        : power  :                   : 2.5V    :           :                
+VCCD_PLL1                    : Y9        : power  :                   : 1.0V    :           :                
+CURRENT_PC[53]               : Y10       : output : 2.5 V             :         : 3         : N              
+GND                          : Y11       : gnd    :                   :         :           :                
+CONSTANT_4[44]               : Y12       : input  : 2.5 V             :         : 3         : N              
+CONSTANT_4[35]               : Y13       : input  : 2.5 V             :         : 3         : N              
+CONSTANT_4[31]               : Y14       : input  : 2.5 V             :         : 3         : N              
+CURRENT_PC[36]               : Y15       : output : 2.5 V             :         : 3         : N              
+CONSTANT_4[40]               : Y16       : input  : 2.5 V             :         : 4         : N              
+CONSTANT_4[50]               : Y17       : input  : 2.5 V             :         : 4         : N              
+GND                          : Y18       : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : Y19       :        :                   :         : 4         :                
+VCCD_PLL4                    : Y20       : power  :                   : 1.0V    :           :                
+VCCA4                        : Y21       : power  :                   : 2.5V    :           :                
+LOOK[56]                     : Y22       : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : Y23       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : Y24       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : Y25       :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : Y26       :        :                   :         : 5         :                
+GND+                         : Y27       :        :                   :         : 5         :                
+GND+                         : Y28       :        :                   :         : 5         :                

@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Fri May 22 13:25:31 2026
+Quartus II 64-Bit Version : 13.1.0 Build 162 10/23/2013 SJ Web Edition
+Revision Name : top_level_pgh
+Top-level Entity Name : top_level_pgh
+Family : Cyclone IV E
+Total logic elements : 1,546
+    Total combinational functions : 1,201
+    Dedicated logic registers : 813
+Total registers : 813
+Total pins : 417
+Total virtual pins : 0
+Total memory bits : 8,192
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

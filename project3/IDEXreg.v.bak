@@ -1,0 +1,18 @@
+module IDEXreg (
+    input clk,
+    // ID 단계에서 들어오는 입력들
+    input [63:0] ID_PC, ID_ReadData1, ID_ReadData2, ID_Imm,
+    input [4:0] ID_Rd, 
+    input ID_RegWrite, ID_MemtoReg, // ... 기타 제어 신호들
+    
+    // EX 단계로 나가는 출력들
+    output reg [63:0] EX_PC, EX_ReadData1, EX_ReadData2, EX_Imm,
+    output reg [4:0] EX_Rd,
+    output reg EX_RegWrite, EX_MemtoReg // ...
+);
+    always @(posedge clk) begin
+        EX_PC <= ID_PC;
+        EX_ReadData1 <= ID_ReadData1;
+        // ... 모든 입력을 출력 레지스터에 대입
+    end
+endmodule
